@@ -40,3 +40,35 @@ Headings,Ordered list,div element, paragraph and unordered list
 Images, Video tags and Hyperlinks
 
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/img_video_hyper.jpg)
+
+
+_**2.CSS Task**_
+
+**Task 1: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.**
+
+We have been provided with the source code for this task. So, i have added the same code to my repository and added notification icon anf image at the right top corner and also added recently opened tabs below the search bar.
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_task_1_c1.jpg)
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_task_1_c2.jpg)
+
+To have a recently opened tabs, I have used a css file where I have created which is used for the stylings and the HTML page consists of the code which is viewable.
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_task1.jpg)
+
+
+**Output:**
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_tasl1_output.jpg)
+
+**Task 2: Create a 'cube-shaped color grid' using div elements**
+
+Using the same CSS code which have been designed for the above task, I have written a separate HTML file for displaying the grid colors.
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_task2.jpg)
+
+**Output:**
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP2/Documentation/Screenshots/css_task2_output.jpg)
+
+
