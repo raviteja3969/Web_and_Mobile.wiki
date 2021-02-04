@@ -37,3 +37,35 @@ When result is draw:
 	
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/draw.JPG)
 	
+	
+
+### Task - 2	
+
+### Responsive Web Design (RWD)
+
+The task in this phase is to design a mockup page. The link to the sample mockup page: Sample mockup
+
+Todo this task, we are using a Responsive Web design which is discussed in the class. Initially, the images are resized and placed in the respective folders.
+
+Step 1: Added the respective links for Responsive Web design
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/rwd_head.JPG)
+
+Step 2: Changed the Name and designation in the necessary fields.
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/Name_designation.JPG)
+
+Step 3: Added the necessary images required to demonstrate RWD.
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/step3.JPG)
+
+Step 4: Made required changed in Featured Work
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/step_4.JPG)
+
+Output with full screen and minimised screen:
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/full_ouput.JPG)
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP3/Documentation/output_resized.JPG)
+
