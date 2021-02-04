@@ -3,7 +3,7 @@
 ## Name: Ravi Teja Nidanampally
 ## Class ID: 22
 
-###Objective
+### Objective
 
 The main objective of this ICP is to learn about the Media queries, responsive web design, Bootstrap, Grid layout and basics of JavaScript
 
