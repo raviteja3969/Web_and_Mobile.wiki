@@ -41,3 +41,19 @@ JavaScript Code:
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP5/Documentation/output_3.JPG)
 
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP5/Documentation/output_4.JPG)
+
+**Task_2**
+
+Countdown timer:
+
+Our task is to design an application to start countdown from a given point of time when includes Months, Days, Hours, Minutes and seconds left for the event to occur.
+
+Code:
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP5/Documentation/counter_1.JPG)
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP5/Documentation/counter_2.JPG)
+
+output:
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP5/Documentation/counter_output.JPG)
