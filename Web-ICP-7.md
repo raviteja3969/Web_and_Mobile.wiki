@@ -50,6 +50,14 @@ Update and delete functionality:
 
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP7/Documentation/8.JPG)
 
+List of books :
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP7/Documentation/book_list.JPG)
+
+List of books after deletion:
+
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP7/Documentation/book_list_after_del.JPG)
+
 Screenshot after updating the record:
 
 ![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Web/ICP7/Documentation/9.JPG)
