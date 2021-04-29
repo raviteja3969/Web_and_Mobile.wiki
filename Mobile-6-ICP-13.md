@@ -14,37 +14,37 @@ To create Medical Assistant application.
 
 The initial page when the app gets installed is as follows.
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/Home%20screen.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/1.JPG)
 
 When the user tries to introduce the name, then it appears as follows:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/My%20name%20is%20Kaushik.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/2.JPG)
 
 Then the google assistant replies as follows:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/My%20name%20is%20Kaushik_1.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/3.JPG)
 
 When the user gives the input, it takes as follows.
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/I%20am%20not%20feeling%20well%20what%20should%20I%20do.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/4.JPG)
 
 The assistant replies as follows:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/I%20am%20not%20feeling%20well%20what%20should%20I%20do_1.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/5.JPG)
 
-when the user says, thank you:
+when the user asks for the time:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/Thank%20you%20my%20medical%20assistant.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/6.JPG)
 
 The assistant replies as follows:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/Thank%20you%20my%20medical%20assistant_1.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/7.JPG)
 
-And finally, when the user asks for the time:
+And finally, when the user says, thank you:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/What%20time%20is%20it.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/8.JPG)
 
 The reply is as follows:
 
-![](https://github.com/raviteja3969/Web-Mobile-Programming_ICP/blob/master/Mobile_Programming/Mobile_Lesson6/Documentation/What%20time%20is%20it_1.jpg)
+![](https://github.com/raviteja3969/Web_and_Mobile/blob/main/Mobile/ICP13/Documentation/9.JPG)
 
